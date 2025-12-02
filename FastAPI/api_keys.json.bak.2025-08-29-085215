@@ -1,0 +1,10 @@
+{
+  "dify": {
+    "base_url": "https://172.16.111.61",
+    "身份证识别": "app-E7ikL5LuxC3rwqj4RR6EuQzL",
+    "营业执照识别": "dify_biz_789012",
+    "图片分辨率识别": "dify_image_345678"
+  },
+  "maxkb": "maxkb_general_901234",
+  "ragflow": "ragflow_general_567890"
+}

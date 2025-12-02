@@ -1,0 +1,554 @@
+{
+  "apifoxProject": "1.0.0",
+  "$schema": {
+    "app": "apifox",
+    "type": "project",
+    "version": "1.2.0"
+  },
+  "info": {
+    "name": "个人项目",
+    "description": "",
+    "mockRule": {
+      "rules": [],
+      "enableSystemRule": true
+    }
+  },
+  "apiCollection": [
+    {
+      "name": "根目录",
+      "id": 50349917,
+      "auth": {},
+      "securityScheme": {},
+      "parentId": 0,
+      "serverId": "",
+      "description": "",
+      "identityPattern": {
+        "httpApi": {
+          "type": "methodAndPath",
+          "bodyType": "",
+          "fields": []
+        }
+      },
+      "shareSettings": {},
+      "visibility": "SHARED",
+      "moduleId": 5307513,
+      "preProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "postProcessors": [
+        {
+          "id": "inheritProcessors",
+          "type": "inheritProcessors",
+          "data": {}
+        }
+      ],
+      "inheritPostProcessors": {},
+      "inheritPreProcessors": {},
+      "items": [
+        {
+          "name": "平台服务接口",
+          "api": {
+            "id": "341818827",
+            "method": "post",
+            "path": "/api/process",
+            "parameters": {
+              "header": [
+                {
+                  "name": "Content-Type",
+                  "required": true,
+                  "example": "application/json",
+                  "description": "",
+                  "id": "glufY8Jb9E",
+                  "type": "string"
+                },
+                {
+                  "name": "X-API-Key",
+                  "required": true,
+                  "example": "dify_idcard_123456",
+                  "description": "",
+                  "id": "9fL4Thfyt3",
+                  "type": "string"
+                }
+              ]
+            },
+            "auth": {},
+            "securityScheme": {},
+            "commonParameters": {},
+            "responses": [
+              {
+                "id": "754827377",
+                "code": 200,
+                "name": "成功",
+                "headers": [],
+                "jsonSchema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string"
+                    },
+                    "service": {
+                      "type": "string"
+                    },
+                    "app": {
+                      "type": "string"
+                    },
+                    "message": {
+                      "type": "string"
+                    },
+                    "result": {
+                      "type": "object",
+                      "properties": {
+                        "action": {
+                          "type": "string"
+                        },
+                        "api_key_used": {
+                          "type": "string"
+                        },
+                        "params": {
+                          "type": "object",
+                          "properties": {
+                            "user_id": {
+                              "type": "string"
+                            },
+                            "name_input": {
+                              "type": "string"
+                            },
+                            "id_input": {
+                              "type": "string"
+                            },
+                            "response_mode": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "user_id",
+                            "name_input",
+                            "id_input",
+                            "response_mode"
+                          ]
+                        },
+                        "base_url_used": {
+                          "type": "string"
+                        },
+                        "files_uploaded": {
+                          "type": "integer"
+                        },
+                        "uploaded_files": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "filename": {
+                                "type": "string"
+                              },
+                              "upload_file_id": {
+                                "type": "string"
+                              },
+                              "type": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "upload_status": {
+                          "type": "string"
+                        },
+                        "workflow_status": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "action",
+                        "api_key_used",
+                        "params",
+                        "base_url_used",
+                        "files_uploaded",
+                        "uploaded_files",
+                        "upload_status",
+                        "workflow_status"
+                      ]
+                    },
+                    "workflow_result": {
+                      "type": "object",
+                      "properties": {
+                        "task_id": {
+                          "type": "string"
+                        },
+                        "workflow_run_id": {
+                          "type": "string"
+                        },
+                        "data": {
+                          "type": "object",
+                          "properties": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "workflow_id": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "type": "string"
+                            },
+                            "outputs": {
+                              "type": "object",
+                              "properties": {
+                                "name_input": {
+                                  "type": "string"
+                                },
+                                "id_input": {
+                                  "type": "string"
+                                },
+                                "files": {
+                                  "type": "string"
+                                }
+                              },
+                              "required": [
+                                "name_input",
+                                "id_input",
+                                "files"
+                              ]
+                            },
+                            "error": {
+                              "type": "string"
+                            },
+                            "elapsed_time": {
+                              "type": "number"
+                            },
+                            "total_tokens": {
+                              "type": "integer"
+                            },
+                            "total_steps": {
+                              "type": "integer"
+                            },
+                            "created_at": {
+                              "type": "integer"
+                            },
+                            "finished_at": {
+                              "type": "integer"
+                            }
+                          },
+                          "required": [
+                            "id",
+                            "workflow_id",
+                            "status",
+                            "outputs",
+                            "error",
+                            "elapsed_time",
+                            "total_tokens",
+                            "total_steps",
+                            "created_at",
+                            "finished_at"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "task_id",
+                        "workflow_run_id",
+                        "data"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "service",
+                    "app",
+                    "message",
+                    "result",
+                    "workflow_result"
+                  ]
+                },
+                "description": "",
+                "contentType": "json",
+                "mediaType": "",
+                "oasExtensions": ""
+              }
+            ],
+            "responseExamples": [
+              {
+                "name": "成功示例",
+                "data": "{\"status\":\"success\",\"service\":\"dify\",\"app\":\"身份证识别\",\"message\":\"dify平台身份证识别处理完成\",\"result\":{\"action\":\"dify_身份证识别\",\"api_key_used\":\"***nbEc\",\"params\":{\"user_id\":\"abc-123\",\"name_input\":\"张三\",\"id_input\":\"123456\",\"response_mode\":\"blocking\"},\"base_url_used\":\"http://127.0.0.1\",\"files_uploaded\":1,\"uploaded_files\":[{\"filename\":\"问题列表.txt\",\"upload_file_id\":\"a17b1a9a-162a-43f1-96c9-99bb7a4c1346\",\"type\":\"document\"}],\"upload_status\":\"所有文件上传成功\",\"workflow_status\":\"工作流执行成功\"},\"workflow_result\":{\"task_id\":\"66d00a93-3e22-4854-a006-4f1331081009\",\"workflow_run_id\":\"08311d18-340d-48f6-9d7a-90f087a000be\",\"data\":{\"id\":\"08311d18-340d-48f6-9d7a-90f087a000be\",\"workflow_id\":\"7a2d1611-eff1-4787-acc9-82640ee04345\",\"status\":\"succeeded\",\"outputs\":{\"name_input\":\"张三\",\"id_input\":\"123456\",\"files\":\"<think>\\n\\n我现在需要处理用户的请求，用户提供了一个文档，里面是问题列表，要求识别文档中的文字并以JSON格式输出结果。首先，我需要仔细阅读用户提供的文档内容，确保准确识别所有文字。\\n\\n文档内容是：“问题列表：北京移动可以改套餐吗 有59的套餐吗 能改39的吗 59的呢 1 改59花卡 我有宽带能改吗 联通有什么套餐 有大流量的吗 不够用 好吧”。看起来这些是一系列的问题，可能是用户的提问记录。\\n\\n接下来，我需要将这些文字整理成JSON格式。用户要求的是识别文字，所以应该将这些问题作为一个列表项，比如键为“问题列表”，值为包含所有问题的数组。需要注意的是，“1”这个单独的字符可能也是一个问题或者输入，需要保留。\\n\\n现在，我需要检查每个问题是否准确提取。原文档中的问题依次是：“北京移动可以改套餐吗”、“有59的套餐吗”、“能改39的吗”、“59的呢”、“1”、“改59花卡”、“我有宽带能改吗”、“联通有什么套餐”、“有大流量的吗”、“不够用”、“好吧”。这些都需要作为数组中的元素。\\n\\n然后，构建JSON结构，确保语法正确，使用双引号，数组元素用逗号分隔，最后用大括号包裹。需要注意中文标点和英文标点的使用，这里文档中的问题之间是用空格分隔的，所以直接按顺序提取即可。\\n\\n最后，确认JSON格式是否正确，没有遗漏或多余的字符。确保键名正确，值是数组，数组中的每个元素都是字符串。这样应该就能满足用户的需求了。\\n</think>{\\\"问题列表\\\": [\\\"北京移动可以改套餐吗\\\", \\\"有59的套餐吗\\\", \\\"能改39的吗\\\", \\\"59的呢\\\", \\\"1\\\", \\\"改59花卡\\\", \\\"我有宽带能改吗\\\", \\\"联通有什么套餐\\\", \\\"有大流量的吗\\\", \\\"不够用\\\", \\\"好吧\\\"]}\"},\"error\":\"\",\"elapsed_time\":13.193179,\"total_tokens\":634,\"total_steps\":4,\"created_at\":1756264560,\"finished_at\":1756264573}}}",
+                "responseId": 754827377,
+                "ordering": 1,
+                "description": "",
+                "oasKey": "",
+                "oasExtensions": ""
+              }
+            ],
+            "requestBody": {
+              "type": "multipart/form-data",
+              "parameters": [
+                {
+                  "type": "file",
+                  "name": "files",
+                  "required": true,
+                  "example": "file://D:\\桌面\\测试\\智能客服\\问题列表.txt",
+                  "description": "",
+                  "id": "x4Bmx2vb85"
+                },
+                {
+                  "type": "string",
+                  "name": "type",
+                  "required": true,
+                  "example": "image/[png|jpeg|jpg|webp|gif]",
+                  "description": "",
+                  "id": "3alRnwiq1Q"
+                },
+                {
+                  "type": "string",
+                  "name": "service_name",
+                  "required": true,
+                  "example": "dify",
+                  "description": "",
+                  "id": "V2aKVmWHRW"
+                },
+                {
+                  "type": "string",
+                  "name": "app_name",
+                  "required": true,
+                  "example": "身份证识别",
+                  "description": "",
+                  "id": "TIpJWtr17w"
+                },
+                {
+                  "type": "string",
+                  "name": "params",
+                  "required": true,
+                  "example": " {      \"user_id\": \"abc-123\"  ,\"name_input\":\"张三\",\"id_input\":\"123456\" ,\"response_mode\":\"blocking\" }",
+                  "description": "",
+                  "id": "iHOvRAxzgZ"
+                }
+              ],
+              "oasExtensions": ""
+            },
+            "description": "",
+            "tags": [],
+            "status": "developing",
+            "serverId": "",
+            "operationId": "",
+            "sourceUrl": "",
+            "ordering": 10,
+            "cases": [],
+            "mocks": [],
+            "customApiFields": "{}",
+            "advancedSettings": {
+              "disabledSystemHeaders": {}
+            },
+            "mockScript": {},
+            "codeSamples": [],
+            "commonResponseStatus": {},
+            "responseChildren": [],
+            "visibility": "INHERITED",
+            "moduleId": 5307513,
+            "oasExtensions": "",
+            "type": "http",
+            "preProcessors": [],
+            "postProcessors": [],
+            "inheritPostProcessors": {},
+            "inheritPreProcessors": {}
+          }
+        }
+      ]
+    }
+  ],
+  "socketCollection": [],
+  "docCollection": [],
+  "webSocketCollection": [],
+  "socketIOCollection": [],
+  "responseCollection": [],
+  "schemaCollection": [],
+  "securitySchemeCollection": [],
+  "requestCollection": [
+    {
+      "name": "根目录",
+      "children": [],
+      "items": [
+        {
+          "id": 3676013,
+          "createdAt": "2025-08-25T14:37:54.000Z",
+          "updatedAt": "2025-08-27T02:59:04.000Z",
+          "name": "统一接口",
+          "method": "post",
+          "path": "http://localhost:9001/api/process",
+          "requestBody": {
+            "type": "application/json",
+            "parameters": [
+              {
+                "type": "file",
+                "name": "files",
+                "sampleValue": [
+                  "file://D:\\证书+简历\\身份证\\倩爸妈身份证\\IMG_20130925_141428.jpg",
+                  "file://D:\\证书+简历\\身份证\\倩爸妈身份证\\IMG_20130925_141442.jpg"
+                ],
+                "value": [
+                  "file://D:\\证书+简历\\身份证\\倩爸妈身份证\\IMG_20130925_141428.jpg",
+                  "file://D:\\证书+简历\\身份证\\倩爸妈身份证\\IMG_20130925_141442.jpg"
+                ],
+                "enable": true
+              },
+              {
+                "type": "string",
+                "name": "type",
+                "sampleValue": "image/[png|jpeg|jpg|webp|gif]",
+                "value": "image/[png|jpeg|jpg|webp|gif]",
+                "enable": true
+              },
+              {
+                "type": "string",
+                "name": "service_name",
+                "sampleValue": "dify",
+                "value": "dify",
+                "enable": true
+              },
+              {
+                "type": "string",
+                "name": "app_name",
+                "sampleValue": "身份证识别",
+                "value": "身份证识别",
+                "enable": true
+              },
+              {
+                "type": "string",
+                "name": "params",
+                "sampleValue": " {      \"user_id\": \"abc-123\"  ,\"name_input\":\"张三\",\"id_input\":\"123456\" ,\"response_mode\":\"blocking\" }",
+                "value": " {      \"user_id\": \"abc-123\"  ,\"name_input\":\"张三\",\"id_input\":\"123456\" ,\"response_mode\":\"blocking\" }",
+                "enable": true
+              }
+            ],
+            "jsonSchema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "parameters": {
+            "header": [
+              {
+                "name": "Content-Type",
+                "value": "application/json",
+                "sampleValue": "application/json",
+                "enable": true
+              },
+              {
+                "name": "X-API-Key",
+                "value": "dify_idcard_123456",
+                "sampleValue": "dify_idcard_123456",
+                "enable": true
+              }
+            ]
+          },
+          "commonParameters": {
+            "query": [],
+            "body": [],
+            "header": [],
+            "cookie": []
+          },
+          "preProcessors": [],
+          "postProcessors": [],
+          "auth": {},
+          "advancedSettings": {},
+          "folderId": 0,
+          "projectId": 5869434,
+          "creatorId": 2775373,
+          "editorId": 2775373
+        }
+      ]
+    }
+  ],
+  "environments": [
+    {
+      "name": "localhost",
+      "requestProxyAgentSettings": {},
+      "variables": [],
+      "parameters": {
+        "cookie": [],
+        "query": [],
+        "header": [],
+        "body": []
+      },
+      "type": "normal",
+      "visibility": "protected",
+      "ordering": 30,
+      "tags": [
+        {
+          "name": "",
+          "color": "#EB2F96"
+        }
+      ],
+      "id": "37196504",
+      "baseUrl": "http://127.0.0.1:8000",
+      "baseUrls": {
+        "default": "http://127.0.0.1:8000"
+      }
+    }
+  ],
+  "commonScripts": [],
+  "globalVariables": [],
+  "commonParameters": null,
+  "projectSetting": {
+    "id": "5895612",
+    "auth": {},
+    "securityScheme": {},
+    "gateway": [],
+    "language": "zh-CN",
+    "apiStatuses": [
+      "developing",
+      "testing",
+      "released",
+      "deprecated"
+    ],
+    "mockSettings": {},
+    "preProcessors": [],
+    "postProcessors": [],
+    "advancedSettings": {
+      "enableJsonc": false,
+      "enableBigint": false,
+      "responseValidate": true,
+      "enableTestScenarioSetting": false,
+      "enableYAPICompatScript": false,
+      "isDefaultUrlEncoding": 2,
+      "publishedDocUrlRules": {
+        "defaultRule": "RESOURCE_KEY_ONLY",
+        "resourceKeyStandard": "NEW"
+      }
+    },
+    "initialDisabledMockIds": [],
+    "servers": [
+      {
+        "id": "default",
+        "name": "默认服务"
+      }
+    ],
+    "cloudMock": {
+      "security": "free",
+      "enable": false,
+      "tokenKey": "apifoxToken"
+    }
+  },
+  "customFunctions": [],
+  "projectTestCaseCategories": [
+    {
+      "id": 805626,
+      "name": "正向"
+    },
+    {
+      "id": 805627,
+      "name": "负向"
+    },
+    {
+      "id": 805628,
+      "name": "边界值"
+    },
+    {
+      "id": 805629,
+      "name": "安全性"
+    },
+    {
+      "id": 805630,
+      "name": "其他"
+    }
+  ],
+  "projectAssociations": []
+}
